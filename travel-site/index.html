@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel - Paquetes de Viaje</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="top-left">
+                <select id="language">
+                    <option value="es">ES</option>
+                    <option value="en">EN</option>
+                </select>
+                <span class="our-social">NUESTRAS REDES</span>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fab fa-pinterest-p"></i></a>
+                </div>
+            </div>
+            <div class="top-right">
+                <a href="#">PAQUETES DE TOURS</a>
+                <a href="#">CONTÁCTANOS</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Navigation -->
+    <nav class="main-nav">
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-wave-square"></i>
+                <span>Travel.</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#" class="active">INICIO</a></li>
+                <li><a href="#">PAQUETES</a></li>
+                <li><a href="#">TIENDA</a></li>
+                <li><a href="#">NOSOTROS</a></li>
+                <li><a href="#">PÁGINAS</a></li>
+                <li><a href="#">NOTICIAS</a></li>
+                <li><a href="#">CONTACTO</a></li>
+            </ul>
+            <button class="book-now-btn">RESERVAR AHORA</button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-overlay">
+            <div class="container">
+                <div class="hero-content">
+                    <p class="hero-subtitle">NUESTROS PAQUETES</p>
+                    <h1 class="hero-title">Busca tus Vacaciones</h1>
+                    
+                    <div class="search-box">
+                        <div class="search-row">
+                            <div class="search-field">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <select>
+                                    <option>Todos los Destinos</option>
+                                    <option>Treking Faro San Isidro</option>
+                                    <option>Full Day Torres del Paine</option>
+                                    <option>Treking Base Torres</option>
+                                    <option>Fuerte Bulnes</option>
+                                    <option>Avistamiento de Delfines</option>
+                                </select>
+                            </div>
+                            <div class="search-field">
+                                <i class="far fa-calendar"></i>
+                                <input type="date">
+                            </div>
+                            <div class="search-field price-range">
+                                <i class="fas fa-dollar-sign"></i>
+                                <input type="range" min="0" max="80000" value="80000" class="slider" id="priceRange">
+                                <span class="price-value">80000 $</span>
+                            </div>
+                            <div class="search-field checkbox-field">
+                                <input type="checkbox" id="promotions">
+                                <label for="promotions">Solo promociones</label>
+                            </div>
+                        </div>
+                        <button class="more-filters-btn">▼ MÁS FILTROS</button>
+                    </div>
+
+                    <div class="hero-footer">
+                        <div class="sort-options">
+                            <span class="sort-btn active">PRECIO ▼</span>
+                            <span class="sort-btn">NOMBRE ▼</span>
+                        </div>
+                        <div class="view-options">
+                            <i class="fas fa-th active"></i>
+                            <i class="fas fa-list"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Packages Section -->
+    <section class="packages">
+        <div class="container">
+            <div class="packages-grid">
+                <!-- Package 1 -->
+                <div class="package-card">
+                    <div class="package-image">
+                        <img src="https://viajessp.my.canva.site/torrespatagonia/_assets/media/52e47d231a9e45037018b21dd134bca7.png" alt="Koh Samui">
+                        <span class="package-tag">CULTURAL</span>
+                        <span class="package-tag">RELAX</span>
+                    </div>
+                    <div class="package-content">
+                        <h3>Treking Faro San Isidro</h3>
+                        <p class="location"><i class="fas fa-map-marker-alt"></i> Torres del Paine</p>
+                        <p class="price">$60.000 </p>
+                        <p class="description">Disfruta de playas paradisíacas y cultura tailandesa en una de las islas más hermosas del mundo.</p>
+                        <button class="details-btn">DETALLES</button>
+                    </div>
+                </div>
+
+                <!-- Package 2 -->
+                <div class="package-card">
+                    <div class="package-image">
+                        <img src="https://viajessp.my.canva.site/torrespatagonia/_assets/media/c720a4ad5f0182125bcbbf8a4f521b1b.png" alt="Bora Bora">
+                        <span class="sale-badge">SALE</span>
+                        <span class="package-tag">HISTORIA</span>
+                        <span class="package-tag">CULTURAL</span>
+                    </div>
+                    <div class="package-content">
+                        <h3>Full Day Torres del Paine</h3>
+                        <p class="location"><i class="fas fa-map-marker-alt"></i> Polinesia Francesa</p>
+                        <p class="price"><span class="old-price">1000</span> $80.000</p>
+                        <p class="description">Experimenta la magia de los bungalows sobre el agua y las aguas turquesa cristalinas del Pacífico.</p>
+                        <button class="details-btn">DETALLES</button>
+                    </div>
+                </div>
+
+                <!-- Package 3 -->
+                <div class="package-card">
+                    <div class="package-image">
+                        <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800" alt="Maldivas">
+                        <span class="package-tag">DEPORTE</span>
+                        <span class="package-tag">RELAX</span>
+                    </div>
+                    <div class="package-content">
+                        <h3>Treking Base Torres</h3>
+                        <p class="location"><i class="fas fa-map-marker-alt"></i> Maldivas</p>
+                        <p class="price">400 $</p>
+                        <p class="description">Sumérgete en un paraíso acuático con arrecifes de coral y una vida marina espectacular.</p>
+                        <button class="details-btn">DETALLES</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter">
+        <div class="newsletter-overlay">
+            <div class="container">
+                <div class="newsletter-content">
+                    <p class="newsletter-subtitle">MANTENTE EN CONTACTO</p>
+                    <h2>Viaja con Nosotros</h2>
+                    <div class="newsletter-form">
+                        <input type="email" placeholder="Tu correo electrónico">
+                        <button>ENVIAR</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <div class="logo">
+                        <i class="fas fa-wave-square"></i>
+                        <span>Travel.</span>
+                    </div>
+                    <p>Tu agencia de viajes de confianza para descubrir los destinos más increíbles del mundo. Ofrecemos experiencias únicas y memorables.</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-pinterest-p"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h4>NUESTRA AGENCIA</h4>
+                    <ul>
+                        <li><a href="#">Servicios</a></li>
+                        <li><a href="#">Seguros</a></li>
+                        <li><a href="#">Agencia</a></li>
+                        <li><a href="#">Turismo</a></li>
+                        <li><a href="#">Pago</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>SOCIOS</h4>
+                    <ul>
+                        <li><a href="#">Booking</a></li>
+                        <li><a href="#">RentalCar</a></li>
+                        <li><a href="#">HostelWorld</a></li>
+                        <li><a href="#">Trivago</a></li>
+                        <li><a href="#">TripAdvisor</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>ÚLTIMO MINUTO</h4>
+                    <ul>
+                        <li><a href="#">Londres</a></li>
+                        <li><a href="#">California</a></li>
+                        <li><a href="#">Indonesia</a></li>
+                        <li><a href="#">Europa</a></li>
+                        <li><a href="#">Oceanía</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>EL MEJOR TEMA DE VIAJES WORDPRESS</p>
+                <p>© COPYRIGHT TRAVEL 2024</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
